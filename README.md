@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá! Eu sou Adriele! 👋
 
-<!--
-**adrielevictoria/adrielevictoria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante do 1º período de **Análise e Desenvolvimento de Sistemas (ADS)**  
+🌱 Atualmente aprendendo **Python**, **HTML**, **CSS** e versionamento com **Git e GitHub**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias e Ferramentas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+### 📊 Estatísticas no GitHub
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=adrielevictoria&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
+</div>
+
+---
+
+### 🌐 Onde me encontrar
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adrielevsilva1@gmail.com)
